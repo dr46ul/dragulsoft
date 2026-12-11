@@ -24,7 +24,7 @@ runs:
           node_modules
           ${{ steps.node-install.outputs.path }}
         key: node-modules-${{ runner.os }}-${{ hashFiles('.nvmrc', 'package.json', 'pnpm-lock.yaml', 'pnpm-workspace.yaml') }}
-    - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
       with:
         node-version-file: .nvmrc
         cache: ${{ steps.node-modules.outputs.cache-hit != 'true' && 'pnpm' || '' }}
