@@ -7,5 +7,8 @@ trustPolicyExclude:
 
 shellEmulator: true
 
+overrides:
+  tar: ^8.0.2
+
 allowBuilds:
   esbuild: true
